@@ -1474,12 +1474,12 @@
                 </p>
               </div>
 
-              {/* CARD INSTITUCIONAL DESTACADO: QUEM SOMOS + REGISTROS CRECI/CREA */}
-              <div className="bg-offwhite rounded-3xl p-6 sm:p-10 border border-gray-200 shadow-sm mb-16">
+              {/* CARD INSTITUCIONAL DESTACADO: QUEM SOMOS + INSTITUIÇÕES OFICIAIS (CREA-SP, CRECI-SP E IBAPE-SP) */}
+              <div className="bg-offwhite rounded-3xl p-6 sm:p-10 border border-gray-200 shadow-sm mb-16 space-y-10">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                   
-                  {/* Coluna Esquerda: Manifesto Institucional & Contatos Rápidos */}
-                  <div className="lg:col-span-7 space-y-5">
+                  {/* Manifesto Institucional & Contatos Rápidos */}
+                  <div className="lg:col-span-8 space-y-5">
                     <div className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-emerald bg-sage/60 px-3 py-1 rounded-full">
                       <Icon name="award" className="w-4 h-4 text-emerald" />
                       <span>Tradição, Rigor Técnico & Ética</span>
@@ -1496,89 +1496,143 @@
                     <blockquote className="border-l-4 border-emerald pl-4 py-1 italic font-serif text-forest text-base sm:text-lg bg-white/70 rounded-r-xl">
                       "Nosso maior patrimônio é você."
                     </blockquote>
+                  </div>
 
-                    {/* Linha de Canais Oficiais de Atendimento */}
-                    <div className="pt-2 flex flex-wrap gap-3 sm:gap-4 text-xs sm:text-sm">
+                  {/* Canais Oficiais de Atendimento */}
+                  <div className="lg:col-span-4">
+                    <div className="bg-white rounded-2xl p-6 border border-emerald/20 shadow-luxury space-y-3">
+                      <span className="text-xs font-bold uppercase tracking-wider text-emerald block">
+                        Atendimento Direto
+                      </span>
                       <a 
                         href="https://wa.me/5511971691023?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20Alloggi%20Neg%C3%B3cios%20Imobili%C3%A1rios." 
                         target="_blank" 
                         rel="noopener noreferrer" 
-                        className="inline-flex items-center space-x-2 bg-[#25D366] hover:bg-[#20ba5a] text-white px-4 py-2.5 rounded-xl font-semibold shadow-sm transition-all"
+                        className="w-full inline-flex items-center justify-center space-x-2 bg-[#25D366] hover:bg-[#20ba5a] text-white px-4 py-3 rounded-xl text-sm font-semibold shadow-sm transition-all"
                       >
                         <Icon name="whatsapp" className="w-4 h-4" />
                         <span>(11) 97169-1023</span>
                       </a>
                       <a 
                         href="tel:+551127586393" 
-                        className="inline-flex items-center space-x-2 bg-white hover:bg-gray-100 text-forest px-4 py-2.5 rounded-xl font-semibold border border-gray-200 transition-all"
+                        className="w-full inline-flex items-center justify-center space-x-2 bg-offwhite hover:bg-gray-100 text-forest px-4 py-2.5 rounded-xl text-sm font-semibold border border-gray-200 transition-all"
                       >
                         <Icon name="phone" className="w-4 h-4 text-emerald" />
                         <span>Fixo: (11) 2758-6393</span>
                       </a>
                       <a 
                         href="mailto:allogginegocios@gmail.com" 
-                        className="inline-flex items-center space-x-2 bg-white hover:bg-gray-100 text-forest px-4 py-2.5 rounded-xl font-semibold border border-gray-200 transition-all"
+                        className="w-full inline-flex items-center justify-center space-x-2 bg-offwhite hover:bg-gray-100 text-forest px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border border-gray-200 transition-all"
                       >
-                        <Icon name="mail" className="w-4 h-4 text-emerald" />
-                        <span>allogginegocios@gmail.com</span>
+                        <Icon name="mail" className="w-4 h-4 text-emerald flex-shrink-0" />
+                        <span className="truncate">allogginegocios@gmail.com</span>
                       </a>
                     </div>
                   </div>
+                </div>
 
-                  {/* Coluna Direita: Registros Profissionais (CRECI-SP e CREA-SP) com Emblema */}
-                  <div className="lg:col-span-5">
-                    <div className="bg-white rounded-2xl p-6 sm:p-7 border border-emerald/20 shadow-luxury space-y-5">
-                      
-                      {/* Selo Visual dos Órgãos Oficiais */}
-                      <div className="flex items-center justify-center p-3 bg-gradient-to-b from-gray-50 to-white rounded-xl border border-gray-100">
-                        <img 
-                          src="Logo cresci.jpeg" 
-                          alt="Credenciamento CRECI-SP e CREA-SP - Alloggi Negócios Imobiliários" 
-                          loading="lazy"
-                          decoding="async"
-                          className="h-24 sm:h-28 w-auto object-contain drop-shadow-sm"
-                        />
-                      </div>
-
-                      <div className="border-t border-gray-100 pt-4 space-y-3">
-                        <h4 className="text-xs font-bold uppercase tracking-wider text-charcoal-muted">
-                          Registros Profissionais Oficiais
-                        </h4>
-
-                        {/* Registro CRECI-SP */}
-                        <div className="flex items-start space-x-3 p-3 rounded-xl bg-sage/30 border border-emerald/15">
-                          <div className="w-8 h-8 rounded-lg bg-forest text-sage flex items-center justify-center flex-shrink-0 mt-0.5">
-                            <Icon name="shield" className="w-4 h-4 text-emerald-light" />
-                          </div>
-                          <div>
-                            <span className="block font-bold text-forest text-sm">
-                              CRECI-SP
-                            </span>
-                            <span className="text-xs text-charcoal-muted leading-tight block">
-                              Conselho Regional de Corretores de Imóveis • Garantia de idoneidade jurídica, sigilo e conformidade documental.
-                            </span>
-                          </div>
-                        </div>
-
-                        {/* Registro CREA-SP */}
-                        <div className="flex items-start space-x-3 p-3 rounded-xl bg-sage/30 border border-emerald/15">
-                          <div className="w-8 h-8 rounded-lg bg-forest text-sage flex items-center justify-center flex-shrink-0 mt-0.5">
-                            <Icon name="award" className="w-4 h-4 text-emerald-light" />
-                          </div>
-                          <div>
-                            <span className="block font-bold text-forest text-sm">
-                              CREA-SP
-                            </span>
-                            <span className="text-xs text-charcoal-muted leading-tight block">
-                              Conselho Regional de Engenharia e Agronomia • Competência técnica em engenharia, avaliação estrutural e arquitetura.
-                            </span>
-                          </div>
-                        </div>
-                      </div>
-
-                    </div>
+                {/* Instituições Oficiais: CREA-SP, CRECI-SP e IBAPE-SP */}
+                <div className="border-t border-gray-200/80 pt-8">
+                  <div className="text-center max-w-2xl mx-auto mb-6">
+                    <span className="inline-block text-xs font-bold uppercase tracking-widest text-emerald mb-1">
+                      Credenciamento & Respaldo Técnico
+                    </span>
+                    <h4 className="font-serif text-xl sm:text-2xl font-bold text-forest">
+                      Instituições Oficiais de Referência
+                    </h4>
                   </div>
 
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    {/* CREA-SP */}
+                    <a
+                      href="https://www.creasp.org.br"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group bg-white rounded-2xl p-6 border border-emerald/20 hover:border-emerald/50 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col justify-between"
+                    >
+                      <div>
+                        <div className="h-28 bg-white rounded-xl border border-gray-100 px-4 py-3 flex items-center justify-center mb-5 group-hover:bg-gray-50/60 transition-colors">
+                          <img
+                            src="logos/crea-sp.png"
+                            alt="Logo Oficial CREA-SP - Conselho Regional de Engenharia e Agronomia do Estado de São Paulo"
+                            loading="lazy"
+                            decoding="async"
+                            className="h-20 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                          />
+                        </div>
+                        <span className="block font-bold text-forest text-base mb-1">
+                          CREA-SP
+                        </span>
+                        <p className="text-xs text-charcoal-muted leading-relaxed">
+                          Conselho Regional de Engenharia e Agronomia do Estado de São Paulo • Competência técnica em engenharia, avaliação estrutural e arquitetura.
+                        </p>
+                      </div>
+                      <span className="mt-4 inline-flex items-center space-x-1 text-xs font-semibold text-emerald group-hover:underline">
+                        <span>creasp.org.br</span>
+                        <Icon name="chevron-right" className="w-3.5 h-3.5" />
+                      </span>
+                    </a>
+
+                    {/* CRECI-SP */}
+                    <a
+                      href="https://www.crecisp.gov.br"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group bg-white rounded-2xl p-6 border border-emerald/20 hover:border-emerald/50 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col justify-between"
+                    >
+                      <div>
+                        <div className="h-28 bg-white rounded-xl border border-gray-100 px-4 py-3 flex items-center justify-center mb-5 group-hover:bg-gray-50/60 transition-colors">
+                          <img
+                            src="logos/creci-sp.svg"
+                            alt="Logo Oficial CRECI-SP - Conselho Regional de Corretores de Imóveis do Estado de São Paulo"
+                            loading="lazy"
+                            decoding="async"
+                            className="max-h-16 max-w-full w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                          />
+                        </div>
+                        <span className="block font-bold text-forest text-base mb-1">
+                          CRECI-SP
+                        </span>
+                        <p className="text-xs text-charcoal-muted leading-relaxed">
+                          Conselho Regional de Corretores de Imóveis do Estado de São Paulo • Garantia de idoneidade jurídica, sigilo e conformidade documental.
+                        </p>
+                      </div>
+                      <span className="mt-4 inline-flex items-center space-x-1 text-xs font-semibold text-emerald group-hover:underline">
+                        <span>crecisp.gov.br</span>
+                        <Icon name="chevron-right" className="w-3.5 h-3.5" />
+                      </span>
+                    </a>
+
+                    {/* IBAPE-SP */}
+                    <a
+                      href="https://www.ibape-sp.org.br"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group bg-white rounded-2xl p-6 border border-emerald/20 hover:border-emerald/50 shadow-sm hover:shadow-luxury transition-all duration-300 flex flex-col justify-between"
+                    >
+                      <div>
+                        <div className="h-28 bg-white rounded-xl border border-gray-100 px-4 py-3 flex items-center justify-center mb-5 group-hover:bg-gray-50/60 transition-colors">
+                          <img
+                            src="logos/ibape-sp.png"
+                            alt="Logo Oficial IBAPE-SP - Instituto Brasileiro de Avaliações e Perícias de Engenharia de São Paulo"
+                            loading="lazy"
+                            decoding="async"
+                            className="max-h-16 max-w-full w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                          />
+                        </div>
+                        <span className="block font-bold text-forest text-base mb-1">
+                          IBAPE-SP
+                        </span>
+                        <p className="text-xs text-charcoal-muted leading-relaxed">
+                          Instituto Brasileiro de Avaliações e Perícias de Engenharia de São Paulo • Excelência em avaliações imobiliárias e perícias técnicas de engenharia.
+                        </p>
+                      </div>
+                      <span className="mt-4 inline-flex items-center space-x-1 text-xs font-semibold text-emerald group-hover:underline">
+                        <span>ibape-sp.org.br</span>
+                        <Icon name="chevron-right" className="w-3.5 h-3.5" />
+                      </span>
+                    </a>
+                  </div>
                 </div>
               </div>
 
@@ -1643,7 +1697,7 @@
                     Segurança Jurídica & Técnica
                   </h3>
                   <p className="text-sm text-charcoal-muted leading-relaxed">
-                    Due diligence documental completa e respaldo técnico multidisciplinar com credenciamento profissional <strong>CRECI-SP</strong> e <strong>CREA-SP</strong>.
+                    Due diligence documental completa e respaldo técnico multidisciplinar junto às instituições <strong>CREA-SP</strong>, <strong>CRECI-SP</strong> e <strong>IBAPE-SP</strong>.
                   </p>
                 </div>
 
@@ -2514,6 +2568,65 @@
                   </div>
                 </div>
 
+              </div>
+
+              {/* Faixa Institucional de Logos Oficiais no Rodapé */}
+              <div className="py-8 border-b border-forest-light/60 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div className="text-center md:text-left">
+                  <span className="text-[11px] font-bold uppercase tracking-widest text-emerald-light block">
+                    Respaldo Institucional
+                  </span>
+                  <p className="text-xs text-sage/80 mt-0.5">
+                    Atuação pautada pelos padrões do CREA-SP, CRECI-SP e IBAPE-SP
+                  </p>
+                </div>
+                <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+                  <a
+                    href="https://www.creasp.org.br"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="CREA-SP - Conselho Regional de Engenharia e Agronomia do Estado de São Paulo"
+                    className="bg-white/95 hover:bg-white rounded-xl px-4 py-2.5 h-14 flex items-center justify-center shadow-sm hover:shadow-md transition-all"
+                  >
+                    <img
+                      src="logos/crea-sp.png"
+                      alt="Logo Oficial CREA-SP"
+                      loading="lazy"
+                      decoding="async"
+                      className="h-10 w-auto object-contain"
+                    />
+                  </a>
+                  <a
+                    href="https://www.crecisp.gov.br"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="CRECI-SP - Conselho Regional de Corretores de Imóveis do Estado de São Paulo"
+                    className="bg-white/95 hover:bg-white rounded-xl px-4 py-2.5 h-14 flex items-center justify-center shadow-sm hover:shadow-md transition-all"
+                  >
+                    <img
+                      src="logos/creci-sp.svg"
+                      alt="Logo Oficial CRECI-SP"
+                      loading="lazy"
+                      decoding="async"
+                      className="h-8 w-auto object-contain"
+                    />
+                  </a>
+                  <a
+                    href="https://www.ibape-sp.org.br"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="IBAPE-SP - Instituto Brasileiro de Avaliações e Perícias de Engenharia de São Paulo"
+                    className="bg-white/95 hover:bg-white rounded-xl px-4 py-2.5 h-14 flex items-center justify-center shadow-sm hover:shadow-md transition-all"
+                  >
+                    <img
+                      src="logos/ibape-sp.png"
+                      alt="Logo Oficial IBAPE-SP"
+                      loading="lazy"
+                      decoding="async"
+                      className="h-8 w-auto object-contain"
+                    />
+                  </a>
+                </div>
               </div>
 
               {/* Linha Inferior do Rodapé: Copyright e Redes Sociais */}
