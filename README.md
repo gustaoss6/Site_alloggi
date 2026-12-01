@@ -6,8 +6,6 @@
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D16.0.0-2D6A4F.svg)](https://nodejs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-D8F3DC.svg?color=1B4332)](https://tailwindcss.com/)
 [![React](https://img.shields.io/badge/React-18.x-1B4332.svg)](https://react.dev/)
-[![CRECI-SP](https://img.shields.io/badge/CRECI--SP-257633--F-1B4332.svg)](https://www.crecisp.gov.br/)
-[![CREA-SP](https://img.shields.io/badge/CREA--SP-5069708558-2D6A4F.svg)](https://www.creasp.org.br/)
 
 **ALLOGGI NEGÓCIOS IMOBILIÁRIOS** é uma aplicação web de alto padrão desenvolvida para consultoria e curadoria imobiliária nos bairros mais nobres de São Paulo (Jardins, Itaim Bibi, Pinheiros, Vila Nova Conceição, Moema, Higienópolis e Cidade Jardim).
 
@@ -20,8 +18,6 @@
 * **Celular / WhatsApp:** (11) 97169-1023
 * **Telefone Fixo:** (11) 2758-6393
 * **E-mail de Contato:** allogginegocios@gmail.com
-* **CRECI-SP:** 257633-F (Conselho Regional de Corretores de Imóveis)
-* **CREA-SP:** 5069708558 (Conselho Regional de Engenharia e Agronomia)
 
 ---
 
